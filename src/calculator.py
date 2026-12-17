@@ -8,4 +8,4 @@ def add(a: float, b: float) -> float:
 
 def subtract(a: float, b: float) -> float:
     """Вычитает второе число из первого."""
-    raise NotImplementedError
+    return a - b
