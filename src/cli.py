@@ -25,7 +25,7 @@ def main(argv: list[str] | None = None) -> int:
     try:
         result = OPERATIONS[args.operation](args.a, args.b)
     except ZeroDivisionError as error:
-        print(f"Ошибка: {error}", file=sys.stderr)
+        print(f"Ошибка: {error}. Укажите ненулевой делитель.", file=sys.stderr)
         return 1
     print(f"Результат: {result}")
     return 0
